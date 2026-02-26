@@ -1,0 +1,16 @@
+parameters:
+    level: 6
+    paths:
+        - src
+    ignoreErrors:
+        # Symfony AbstractBundle::loadExtension() parent signature uses untyped array
+        -
+            message: '#Method YoanBernabeu\\WebMcpBundle\\WebMcpBundle::loadExtension\(\) has parameter \$config with no value type specified in iterable type array#'
+            reportUnmatched: false
+
+includes:
+    - vendor/phpstan/phpstan-strict-rules/rules.neon
+    - vendor/phpstan/phpstan-phpunit/extension.neon
+    - vendor/phpstan/phpstan-phpunit/rules.neon
+    - vendor/phpstan/phpstan-deprecation-rules/rules.neon
+    - vendor/phpstan/phpstan-symfony/extension.neon
